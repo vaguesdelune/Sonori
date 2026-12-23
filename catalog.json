@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-12-18",
+  "collections": [
+    {
+      "id": "nova-vol-1",
+      "title": "NOVA",
+      "cover_url": "assets/covers/NOVA COVER 2@1-3000x3000.jpg",
+      "release_date": "2026-12-18",
+      "bundle": {
+        "paddle_price_id": "pri_bundle_nova_001",
+        "price": 129,
+        "currency": "USD"
+      },
+      "tracks": [
+        {
+          "id": "nova-01",
+          "title": "Midnight Signal",
+          "bpm": 118,
+          "key": "F# min",
+          "duration": "3:12",
+          "genre": "Electronic / Ambient",
+          "tags": ["analog", "nocturnal", "cinematic", "pulse"],
+          "preview_url": "https://previews.yourdomain.com/nova-vol-1/nova-01-tagged-128k.mp3",
+          "r2_keys": {
+            "wav": "masters/nova-vol-1/nova-01-midnight-signal.wav",
+            "stems_zip": "stems/nova-vol-1/nova-01-midnight-signal-stems.zip"
+          },
+          "prices": {
+            "standard": 39,
+            "stems": 99,
+            "currency": "USD"
+          },
+          "paddle_price_ids": {
+            "standard": "pri_nova01_std_39",
+            "stems": "pri_nova01_stems_99"
+          },
+          "isrc": "CB-XXX-26-00001",
+          "socan_work_number": "123456789",
+          "iswc": null,
+          "one_stop": true,
+          "splits": {
+            "master_owner": "Sonori",
+            "master_percent": 100,
+            "publishing_owner": "Sonori",
+            "publishing_percent": 100
+          }
+        },
+        {
+          "id": "nova-02",
+          "title": "Glass Horizon",
+          "bpm": 96,
+          "key": "C min",
+          "duration": "2:48",
+          "genre": "Alt R&B / Soul",
+          "tags": ["warm", "keys", "minimal", "late-night"],
+          "preview_url": "https://previews.yourdomain.com/nova-vol-1/nova-02-tagged-128k.mp3",
+          "r2_keys": {
+            "wav": "masters/nova-vol-1/nova-02-glass-horizon.wav",
+            "stems_zip": "stems/nova-vol-1/nova-02-glass-horizon-stems.zip"
+          },
+          "prices": {
+            "standard": 39,
+            "stems": 99,
+            "currency": "USD"
+          },
+          "paddle_price_ids": {
+            "standard": "pri_nova02_std_39",
+            "stems": "pri_nova02_stems_99"
+          },
+          "isrc": "CB-XXX-26-00002",
+          "socan_work_number": null,
+          "iswc": null,
+          "one_stop": true,
+          "splits": {
+            "master_owner": "Sonori",
+            "master_percent": 100,
+            "publishing_owner": "Sonori",
+            "publishing_percent": 100
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+/*
+Font: 		MADE Mountain
+Style: 		Regular
+URL: 		https://youworkforthem.com/font/T18388/made-mountain
+Foundry: 	MadeType
+Foundry: 	https://youworkforthem.com/designer/1002/madetype
+Copyright:	
+Version: 	18
+Created:	April 22, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+
+@font-face {
+	font-family: 'MADEMountain-Regular';
+	src: url('made-mountain-regular.woff2') format('woff2'),
+	     url('made-mountain-regular.woff') format('woff');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}

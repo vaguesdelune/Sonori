@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonori Music Gallery</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="header-container">
+        <h1 class="header">S O N O R I</h1>
+        <h2 class="subheader">Music Gallery</h2>
+
+        <nav class="dash-container">
+    <a href="#gallery">gallery</a>
+    <a href="/dash/sync">sync / label</a>
+    <a href="/dash/free-samples">free sample</a>
+    <a href="/dash/about">about</a>
+  </nav>
+
+    </header>
+
+    <section class="library-container">
+      <div id="library-row-1" class="library-row-1">
+        
+        <div class="audio-container">
+          <!-- Checkbox Trigger -->
+          <input type="checkbox" id="toggle-trigger-1" class="hidden-checkbox">
+          
+          <label for="toggle-trigger-1" class="album-card">
+            <img id="cover" src="assets/covers/NOVA COVER 2@1-3000x3000.jpg" alt="Cover Art">
+            <span class="album-title">*title*</span>
+            <span class="album-hint">Click to explore tracks</span>
+          </label>
+
+          <!-- Dropdown Tracklist (Connected to checkbox via .audio class) -->
+          <div class="audio" id="dropdown">
+            <div class="tracklist">
+              
+              <!-- Track 1 -->
+              <div class="track-row" data-src="assets/audio/track1.mp3">
+                <button class="play-btn" aria-label="Play">▶</button>
+                <span class="track-name">*title 01*</span>
+                <div class="progress-wrapper">
+                  <div class="progress-bar"></div>
+                </div>
+                <span class="track-time">0:00</span>
+              </div>
+
+              <!-- Track 2 -->
+              <div class="track-row" data-src="assets/audio/track2.mp3">
+                <button class="play-btn" aria-label="Play">▶</button>
+                <span class="track-name">*title 02*</span>
+                <div class="progress-wrapper">
+                  <div class="progress-bar"></div>
+                </div>
+                <span class="track-time">0:00</span>
+              </div>
+
+              <!-- Track 3 -->
+              <div class="track-row" data-src="assets/audio/track3.mp3">
+                <button class="play-btn" aria-label="Play">▶</button>
+                <span class="track-name">*title 03*</span>
+                <div class="progress-wrapper">
+                  <div class="progress-bar"></div>
+                </div>
+                <span class="track-time">0:00</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Single hidden audio engine controlled by JS -->
+  <audio id="global-player" preload="metadata"></audio>
+  <script type="module" src="script.js" defer></script>
+</body>
+</html>
