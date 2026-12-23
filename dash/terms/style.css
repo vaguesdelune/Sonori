@@ -293,34 +293,43 @@ th {
 }
 
 @media (max-width: 768px) {
+    .terms-container,
+    .table-scroll {
+        min-width: 0;
+        max-width: 100%;
+    }
+
     .table-scroll {
         border: none;
         background: transparent;
-        overflow-x: visible;
+        overflow-x: clip;
     }
 
-    table,
     .terms-table,
     .terms-table tbody,
-    .terms-table tr,
-    .terms-table td {
+    .terms-table tr {
         display: block;
         width: 100%;
         min-width: 0;
+        max-width: 100%;
     }
-}
 
-@media (max-width: 768px) {
     .terms-table td {
         display: grid;
         grid-template-columns: 38% minmax(0, 1fr);
         align-items: start;
         gap: 10px;
+        min-width: 0;
         padding: 8px 0;
         border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         text-align: right;
         overflow-wrap: anywhere;
         word-break: break-word;
+    }
+
+    .terms-table td > * {
+        min-width: 0;
+        max-width: 100%;
     }
 
     .terms-table td:first-child {
@@ -354,6 +363,7 @@ th {
 @media (max-width: 600px) {
     main {
         padding: 12px;
+        overflow-x: clip;
     }
 
     .header-container {
