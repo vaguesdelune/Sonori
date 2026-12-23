@@ -1,17 +1,19 @@
 @font-face {
     font-family: 'Made Mountain', serif;
-    src: url('assets/fonts/Made-mountain/made-mountain-regular-webfont-full/webfonts/made-mountain-regular.woff') format('woff');
+    src: url('/assets/fonts/Made-mountain/made-mountain-regular-webfont-full/webfonts/made-mountain-regular.woff') format('woff');
     font-style: normal;
     font-display: swap;
 }
 
-*, *::before, *::after { box-sizing: border-box; }
+*, *::before, *::after {
+    box-sizing: border-box;
+}
 
 html, body {
     margin: 0;
     padding: 0;
-    background-color: #0b0b0b;
-    background-image: url("./assets/noise.svg")!important;
+    background-color: var(--random-bg, #224f21);
+background-image: url("../../assets/noise.svg");
     background-repeat: repeat;
     color: #ffffff;
     font-family: 'Space Grotesk', sans-serif;
@@ -27,15 +29,12 @@ main {
     align-items: center;
 }
 
-body.has-mini-player main {
-    padding-bottom: 100px;
-}
-
+/* Shared Textured Glass Containers */
 .header-container, .library-container {
     width: 100%;
     max-width: 1100px;
-    background-color: var(--random-bg, #224f21);
-    background-image: url("./assets/noise.svg")!important;
+    background-color: #0b0b0b;
+background-image: url("../../assets/noise.svg");
     background-repeat: repeat;
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 16px;
@@ -52,7 +51,7 @@ body.has-mini-player main {
 }
 
 h1 {
-    font-family: 'Made Mountain', serif;
+    font-family: "Made Mountain", serif;
     font-size: 36px;
     margin: 0;
     text-align: center;
@@ -62,7 +61,7 @@ h1 {
 }
 
 h2 {
-    font-family: 'Made Mountain', serif;
+    font-family: "Made Mountain", serif;
     font-size: 16px;
     margin: 12px 0 0 0;
     text-align: center;
@@ -72,13 +71,19 @@ h2 {
     font-weight: normal;
 }
 
+a:hover {
+    cursor: pointer;
+}
+
 .dash-container {
-    font-family: 'Made Mountain', serif;
+    font-family: "Made Mountain", serif;
     font-size: 14px;
     margin: 28px 0 0 0;
     letter-spacing: 3px;
     opacity: 0.85;
+    font-weight: lighter;
     display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
@@ -90,6 +95,7 @@ h2 {
     text-decoration: none;
     color: inherit;
     white-space: nowrap;
+    transition: opacity 0.2s ease;
 }
 
 .dash-container a:hover,
@@ -222,41 +228,7 @@ h2 {
 
 
 @media (max-width: 600px) {
-    main {
-        padding: 12px;
-    }
 
-    body.has-mini-player main {
-        padding-bottom: 132px;
-    }
-
-    .header-container {
-        top: 12px;
-        padding: 18px 10px;
-    }
-
-    h1 {
-        font-size: 24px;
-        letter-spacing: 8px;
-        text-indent: 8px;
-    }
-
-    h2 {
-        font-size: 13px;
-        letter-spacing: 3px;
-        text-indent: 3px;
-    }
-
-    .dash-container {
-        margin-top: 18px;
-        font-size: 10px;
-        letter-spacing: 2px;
-        gap: 6px 0;
-    }
-
-    .dash-container a {
-        padding: 2px 9px;
-    }
 
     .library-container {
         margin-top: 18px;

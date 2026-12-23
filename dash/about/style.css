@@ -5,7 +5,7 @@
     font-display: swap;
 }
 
-* {
+*, *::before, *::after {
     box-sizing: border-box;
 }
 
@@ -91,10 +91,10 @@ a:hover {
 
 .dash-container a {
     padding: 4px 14px;
-    border-right: 1px solid rgba(255, 255, 255, 0.25); /* Matches your glass borders */
+    border-right: 1px solid rgba(255, 255, 255, 0.25);
     text-decoration: none;
     color: inherit;
-    white-space: nowrap; /* Prevents "sync / label" or "free sample" from splitting mid-phrase */
+    white-space: nowrap;
     transition: opacity 0.2s ease;
 }
 
@@ -103,10 +103,6 @@ a:hover {
     opacity: 1;
     text-decoration: underline;
     text-underline-offset: 6px;
-}
-
-.dash-container a:hover {
-    opacity: 1;
 }
 
 .dash-container a:last-child {
@@ -146,44 +142,6 @@ p {
 
 
 
-@media (max-width: 600px) {
-    main {
-        padding: 12px;
-    }
-
-    .header-container {
-        top: 12px;
-        padding: 18px 10px;
-    }
-
-    h1 {
-        font-size: 24px;
-        letter-spacing: 8px;
-        text-indent: 8px;
-    }
-
-    h2 {
-        font-size: 13px;
-        letter-spacing: 3px;
-        text-indent: 3px;
-    }
-
-}
-
-@media (max-width: 600px) {
-    /* ...your existing mobile rules... */
-
-    .dash-container {
-        margin-top: 18px;
-        font-size: 10px;
-        letter-spacing: 2px;
-        gap: 6px 0; /* Adds vertical breathing room if links wrap onto 2 lines */
-    }
-
-    .dash-container a {
-        padding: 2px 9px;
-    }
-}
 
 @media (max-width: 600px) {
     p{
