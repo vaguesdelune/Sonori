@@ -5,3 +5,13 @@ const colors = [
 ];
 const randomHex = colors[Math.floor(Math.random() * colors.length)];
 document.documentElement.style.setProperty('--random-bg', randomHex);
+
+
+document.querySelectorAll('[data-request-type]').forEach((card) => {
+    card.addEventListener('click', () => {
+        const select = document.getElementById('request-type');
+        if (select) {
+            select.value = card.dataset.requestType;
+        }
+    });
+});

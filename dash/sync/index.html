@@ -28,13 +28,33 @@
         <section class="sync-hero" aria-labelledby="sync-title">
             <p class="sync-kicker">100% One-Stop · Master &amp; Publishing · Target 24h Turnaround</p>
             <p class="sync-lead">
-                Direct clearance for supervisors, ad agencies, brands, and A&amp;Rs. Shortlist cues below
-                and send a scope brief—formal licenses and splits are papered once terms are agreed.
+                Direct clearance for supervisors, ad agencies, brands, and A&amp;Rs. Pick your lane
+                below, shortlist cues if needed, and send a scope brief—formal licenses and splits
+                are papered once terms are agreed.
             </p>
             <div class="sync-actions">
                 <a href="#shortlist">Browse Cues</a>
                 <a href="#inquiry">Submit Brief</a>
                 <a href="../../assets/Sonori_Sync_Rate_Card.pdf" download>Rate Card (PDF)</a>
+            </div>
+        </section>
+
+        <!-- Two Distinct Lanes -->
+        <section class="sync-section" aria-label="Choose clearance type">
+            <div class="sync-paths">
+                <a href="#inquiry" class="path-card" data-request-type="sync">
+                    <span class="path-kicker">TV · Film · Ads · Games</span>
+                    <h3>Sync Licensing</h3>
+                    <p>One-stop picture placements, stems, cutdowns, and cue-sheet metadata for supervisors and agencies.</p>
+                    <span class="path-cta">Start sync request →</span>
+                </a>
+
+                <a href="#inquiry" class="path-card" data-request-type="major-label">
+                    <span class="path-kicker">Audio · Streaming · Splits</span>
+                    <h3>Major-Label Clearance</h3>
+                    <p>Sample clearance, buyouts or negotiated splits, and clean chain of title for major or imprint releases.</p>
+                    <span class="path-cta">Start label request →</span>
+                </a>
             </div>
         </section>
 
@@ -80,37 +100,54 @@
                     <p>Scoped by media, territory, term, and exclusivity. Non-exclusive cues move fastest; stems and cutdowns on request.</p>
                 </article>
                 <article class="scope-card">
-    <h4>Sampled &amp; Released Tracks</h4>
-    <p>
-        Already cleared a Sonori sample for an audio release or beat lease? Sync rights are still
-        separate. Send the rough cut, media scope, and co-writer/label contacts to
-        <a href="mailto:sync@sonori.com">sync@sonori.com</a> so we can clear Sonori&rsquo;s side
-        quickly alongside the finished recording&rsquo;s master and publishing holders.
-    </p>
-</article>
+                    <h4>Major-Label Samples</h4>
+                    <p>Major-label, major-distributed, or high-budget commercial releases require separate audio clearance—typically an upfront fee and negotiated splits.</p>
+                </article>
+                <article class="scope-card">
+                    <h4>Sampled &amp; Released Tracks</h4>
+                    <p>
+                        Already cleared a Sonori sample for an audio release or beat lease? Sync rights are still
+                        separate. Send the rough cut, media scope, and co-writer/label contacts to
+                        <a href="mailto:sync@sonori.com">sync@sonori.com</a> so we can clear Sonori&rsquo;s side
+                        quickly alongside the finished recording&rsquo;s master and publishing holders.
+                    </p>
+                </article>
             </div>
         </section>
 
         <section id="inquiry" class="sync-section" aria-labelledby="inquiry-heading">
             <h3 id="inquiry-heading" class="section-heading">Clearance &amp; Brief Inquiry</h3>
             <form id="sync-inquiry-form" class="sync-form" novalidate>
-                <label>
-                    <span>Work Email / Agency</span>
-                    <input type="email" name="email" required placeholder="supervisor@agency.com">
-                </label>
-                <label>
-                    <span>Usage &amp; Scope</span>
-                    <input type="text" name="scope" required placeholder="e.g., 1-yr Web/Social, NA, or Major Sample">
-                </label>
-                <label>
-                    <span>Tracks, Deadline &amp; Budget Range</span>
-                    <textarea name="brief" rows="4" required placeholder="Cue titles/ISRCs, rough cut link, air dates, budget anchor"></textarea>
-                </label>
-                <div class="form-footer">
-                    <button type="submit">Send Inquiry</button>
-                    <span id="inquiry-status" role="status" aria-live="polite"></span>
-                </div>
-            </form>
+    <div class="form-row-2">
+        <label>
+            <span>Request Type</span>
+            <select id="request-type" name="requestType">
+                <option value="sync">Sync Licensing</option>
+                <option value="major-label">Major-Label Sample Clearance</option>
+                <option value="sampled-sync">Sync on Sampled / Released Track</option>
+            </select>
+        </label>
+        <label>
+            <span>Work Email / Agency</span>
+            <input type="email" name="email" required placeholder="supervisor@agency.com">
+        </label>
+    </div>
+
+    <label>
+        <span>Usage &amp; Scope</span>
+        <input type="text" name="scope" required placeholder="e.g., 1-yr Web/Social, NA, or Major Sample">
+    </label>
+
+    <label>
+        <span>Tracks, Deadline &amp; Budget Range</span>
+        <textarea name="brief" rows="4" required placeholder="Cue titles/ISRCs, rough cut link, air dates, budget anchor"></textarea>
+    </label>
+
+    <div class="form-footer">
+        <button type="submit">Send Inquiry</button>
+        <span id="inquiry-status" role="status" aria-live="polite"></span>
+    </div>
+</form>
             <p class="sync-fallback">
                 Prefer direct mail? <a href="mailto:sync@sonori.com">sync@sonori.com</a> ·
                 <a href="../terms/">Licensing &amp; Terms</a>
