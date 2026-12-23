@@ -122,6 +122,8 @@ h3 {
 
 .body-container {
     margin-top: 28px;
+    background-color: #0b0b0b;
+    background-image: url("../../assets/noise.svg");
 }
 
 /* Terms-Specific Layout */
