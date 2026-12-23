@@ -4,69 +4,100 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sonori Music Gallery</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <header class="header-container">
-        <h1 class="header">S O N O R I</h1>
-        <h2 class="subheader">Music Gallery</h2>
+      <h1 class="header">S O N O R I</h1>
+      <h2 class="subheader">Music Gallery</h2>
 
-        <nav class="dash-container">
-    <a href="/">gallery</a>
-    <a href="/dash/sync/">sync / label</a>
-    <a href="/dash/free-samples/">free sample</a>
-    <a href="/dash/about/">about</a>
-  </nav>
-
+      <nav class="dash-container">
+        <a href="../../">gallery</a>
+        <a href="../sync/">sync / label</a>
+        <a href="../free-samples/">free sample</a>
+        <a href="../about/">about</a>
+      </nav>
     </header>
 
     <section class="library-container">
       <div id="library-row-1" class="library-row-1">
-        
         <div class="audio-container">
-          <!-- Checkbox Trigger -->
           <input type="checkbox" id="toggle-trigger-1" class="hidden-checkbox">
-          
+
           <label for="toggle-trigger-1" class="album-card">
             <img id="cover" src="assets/covers/NOVA COVER 2@1-3000x3000.jpg" alt="Cover Art">
-            <span class="album-title">*title*</span>
+            <span class="album-title">NOVA</span>
             <span class="album-hint">Click to explore tracks</span>
           </label>
 
-          <!-- Dropdown Tracklist (Connected to checkbox via .audio class) -->
           <div class="audio" id="dropdown">
             <div class="tracklist">
-              
+
               <!-- Track 1 -->
-              <div class="track-row" data-src="assets/audio/track1.mp3">
-                <button class="play-btn" aria-label="Play">▶</button>
-                <span class="track-name">*title 01*</span>
-                <div class="progress-wrapper">
-                  <div class="progress-bar"></div>
+              <div class="track-row"
+                   data-src="assets/audio/track1.mp3"
+                   data-title="*title 01*"
+                   data-pack="NOVA"
+                   data-bpm="92"
+                   data-key="Am"
+                   data-isrc="CB-XXX-26-00001"
+                   data-peaks="[0.22,0.45,0.78,0.64,0.91,0.55,0.38,0.72,0.85,0.49,0.33,0.68,0.95,0.62,0.41,0.77,0.53,0.29,0.61,0.84,0.71,0.46,0.88,0.63,0.35,0.58,0.79,0.92,0.44,0.28,0.65,0.81,0.52,0.39,0.74,0.89,0.61,0.43,0.71,0.55]">
+                <button class="play-btn" aria-label="Play *title 01*">▶</button>
+                <div class="track-info">
+                  <span class="track-name">*title 01*</span>
+                  <button type="button" class="meta-copy-badge" title="Click to copy sync metadata">
+                    92 BPM &bull; Am &bull; CB-XXX-26-00001
+                  </button>
+                </div>
+                <div class="waveform-wrapper" role="slider" aria-label="Seek audio" tabindex="0">
+                  <canvas class="waveform-canvas"></canvas>
                 </div>
                 <span class="track-time">0:00</span>
               </div>
 
               <!-- Track 2 -->
-              <div class="track-row" data-src="assets/audio/track2.mp3">
-                <button class="play-btn" aria-label="Play">▶</button>
-                <span class="track-name">*title 02*</span>
-                <div class="progress-wrapper">
-                  <div class="progress-bar"></div>
+              <div class="track-row"
+                   data-src="assets/audio/track2.mp3"
+                   data-title="*title 02*"
+                   data-pack="NOVA"
+                   data-bpm="118"
+                   data-key="F#m"
+                   data-isrc="CB-XXX-26-00002"
+                   data-peaks="[0.31,0.52,0.68,0.88,0.74,0.45,0.61,0.83,0.94,0.67,0.42,0.55,0.79,0.86,0.51,0.37,0.64,0.78,0.92,0.65,0.48,0.73,0.87,0.59,0.36,0.54,0.81,0.76,0.49,0.32,0.62,0.85,0.71,0.44,0.69,0.91,0.58,0.38,0.66,0.49]">
+                <button class="play-btn" aria-label="Play *title 02*">▶</button>
+                <div class="track-info">
+                  <span class="track-name">*title 02*</span>
+                  <button type="button" class="meta-copy-badge" title="Click to copy sync metadata">
+                    118 BPM &bull; F#m &bull; CB-XXX-26-00002
+                  </button>
+                </div>
+                <div class="waveform-wrapper" role="slider" aria-label="Seek audio" tabindex="0">
+                  <canvas class="waveform-canvas"></canvas>
                 </div>
                 <span class="track-time">0:00</span>
               </div>
 
-              <!-- Track 3 -->
-              <div class="track-row" data-src="assets/audio/track3.mp3">
-                <button class="play-btn" aria-label="Play">▶</button>
-                <span class="track-name">*title 03*</span>
-                <div class="progress-wrapper">
-                  <div class="progress-bar"></div>
+              <!-- Track 3 (no data-peaks -> exercises clean fallback bar) -->
+              <div class="track-row"
+                   data-src="assets/audio/track3.mp3"
+                   data-title="*title 03*"
+                   data-pack="NOVA"
+                   data-bpm="104"
+                   data-key="Cm"
+                   data-isrc="CB-XXX-26-00003">
+                <button class="play-btn" aria-label="Play *title 03*">▶</button>
+                <div class="track-info">
+                  <span class="track-name">*title 03*</span>
+                  <button type="button" class="meta-copy-badge" title="Click to copy sync metadata">
+                    104 BPM &bull; Cm &bull; CB-XXX-26-00003
+                  </button>
+                </div>
+                <div class="waveform-wrapper" role="slider" aria-label="Seek audio" tabindex="0">
+                  <canvas class="waveform-canvas"></canvas>
                 </div>
                 <span class="track-time">0:00</span>
               </div>
@@ -74,13 +105,27 @@
             </div>
           </div>
         </div>
-
       </div>
     </section>
   </main>
 
-  <!-- Single hidden audio engine controlled by JS -->
+  <!-- Persistent Sticky Bottom Mini-Player -->
+  <aside id="mini-player" class="mini-player is-hidden" aria-label="Audio Player">
+    <button id="mp-play-btn" class="play-btn mp-play-btn" aria-label="Play or Pause">▶</button>
+    <div class="mp-meta">
+      <span id="mp-title" class="mp-title">Select a track</span>
+      <span id="mp-sub" class="mp-sub">&mdash;</span>
+    </div>
+    <div id="mp-wave-wrapper" class="waveform-wrapper mp-wave-wrapper" role="slider" aria-label="Mini-player seek bar" tabindex="0">
+      <canvas id="mp-wave-canvas" class="waveform-canvas"></canvas>
+    </div>
+    <div class="mp-time">
+      <span id="mp-current">0:00</span> / <span id="mp-duration">0:00</span>
+    </div>
+    <button id="mp-close-btn" class="mp-close-btn" aria-label="Close player">&times;</button>
+  </aside>
+
   <audio id="global-player" preload="metadata"></audio>
-  <script type="module" src="script.js" defer></script>
+  <script type="module" src="script.js"></script>
 </body>
 </html>
