@@ -392,50 +392,8 @@ a:hover {
 }
 
 @media (max-width: 600px) {
-    .form-row-2 {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Mobile Responsive */
-@media (max-width: 768px) {
-    .sync-paths,
-    .scope-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 600px) {
     main {
         padding: 12px;
-    }
-
-    .header-container {
-        top: 12px;
-        padding: 18px 10px;
-    }
-
-    h1 {
-        font-size: 24px;
-        letter-spacing: 8px;
-        text-indent: 8px;
-    }
-
-    h2 {
-        font-size: 13px;
-        letter-spacing: 3px;
-        text-indent: 3px;
-    }
-
-    .dash-container {
-        margin-top: 18px;
-        font-size: 10px;
-        letter-spacing: 2px;
-        gap: 6px 0;
-    }
-
-    .dash-container a {
-        padding: 2px 9px;
     }
 
     .body-container {
@@ -443,11 +401,41 @@ a:hover {
     }
 
     .sync-container {
-        padding: 22px 18px 28px;
+        padding: 22px 16px 28px;
+    }
+
+    .sync-paths,
+    .sync-checklists,
+    .scope-grid,
+    .form-row-2 {
+        grid-template-columns: 1fr;
     }
 
     .section-heading {
         font-size: 15px;
         letter-spacing: 2px;
+    }
+
+    /* Keep table horizontal scroll contained inside the card */
+    .table-scroll {
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .sync-table {
+        min-width: 560px;
+    }
+
+    .sync-table th,
+    .sync-table td {
+        padding: 10px 10px;
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .form-footer button,
+    .sync-form .submit {
+        width: 100%;
     }
 }
