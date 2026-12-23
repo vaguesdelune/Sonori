@@ -3,37 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sonori Music Gallery</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <title>Sonori — Sync &amp; Label Clearance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <header class="header-container">
         <h1 class="header">S O N O R I</h1>
-        <h2 class="subheader">Music Gallery</h2>
+        <h2 class="subheader">Sync &amp; Label Clearance</h2>
 
         <nav class="dash-container" aria-label="Site navigation">
-    <a href="../../">gallery</a>
-    <a href="../sync/">sync / label</a>
-    <a href="../free-samples/">free sample</a>
-    <a href="../about/">about</a>
-    <a href="../terms/" aria-current="page">terms</a>
-</nav>
-    
-  </nav>
-
+            <a href="../../">gallery</a>
+            <a href="./" aria-current="page">sync / label</a>
+            <a href="../free-samples/">free sample</a>
+            <a href="../about/">about</a>
+            <a href="../terms/">terms</a>
+        </nav>
     </header>
 
-    <div class="body-container">
-    <p>
-        100% One-Stop Cleared • 24-Hour Turnaround
-    </p>
-    </div>
+    <div class="body-container sync-container">
+        <section class="sync-hero" aria-labelledby="sync-title">
+            <p class="sync-kicker">100% One-Stop · Master &amp; Publishing · Target 24h Turnaround</p>
+            <p class="sync-lead">
+                Direct clearance for supervisors, ad agencies, brands, and A&amp;Rs. Shortlist cues below
+                and send a scope brief—formal licenses and splits are papered once terms are agreed.
+            </p>
+            <div class="sync-actions">
+                <a href="#shortlist">Browse Cues</a>
+                <a href="#inquiry">Submit Brief</a>
+                <a href="../../assets/Sonori_Sync_Rate_Card.pdf" download>Rate Card (PDF)</a>
+            </div>
+        </section>
 
-   
+        <section id="shortlist" class="sync-section" aria-labelledby="cues-heading">
+            <div class="section-head">
+                <h3 id="cues-heading" class="section-heading">Cleared Sync &amp; Sample Cues</h3>
+                <div id="shortlist-bar" class="shortlist-bar" hidden>
+                    <span id="shortlist-count">0 cues selected</span>
+                    <button type="button" id="use-shortlist-btn">Attach to Inquiry</button>
+                </div>
+            </div>
+
+            <div class="filter-row" role="group" aria-label="Filter cues">
+                <button type="button" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" data-filter="dark">Dark</button>
+                <button type="button" data-filter="nostalgic">Nostalgic</button>
+                <button type="button" data-filter="stems">Stems Ready</button>
+            </div>
+
+            <div class="table-scroll">
+                <table class="sync-table">
+                    <thead>
+                        <tr>
+                            <th>Cue</th>
+                            <th>BPM / Key</th>
+                            <th>ISRC / ISWC</th>
+                            <th>Preview</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="sync-cue-rows">
+                        <!-- Hydrated from catalog.json in script.js -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="sync-section" aria-labelledby="scope-heading">
+            <h3 id="scope-heading" class="section-heading">How Pricing &amp; Clearance Work</h3>
+            <div class="scope-grid">
+                <article class="scope-card">
+                    <h4>Sync Licensing</h4>
+                    <p>Scoped by media, territory, term, and exclusivity. Non-exclusive cues move fastest; stems and cutdowns on request.</p>
+                </article>
+                <article class="scope-card">
+                    <h4>Major-Label Samples</h4>
+                    <p>Negotiated upfront fee plus backend master/publishing splits. Share a rough mix and usage notes before papering.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="inquiry" class="sync-section" aria-labelledby="inquiry-heading">
+            <h3 id="inquiry-heading" class="section-heading">Clearance &amp; Brief Inquiry</h3>
+            <form id="sync-inquiry-form" class="sync-form" novalidate>
+                <label>
+                    <span>Work Email / Agency</span>
+                    <input type="email" name="email" required placeholder="supervisor@agency.com">
+                </label>
+                <label>
+                    <span>Usage &amp; Scope</span>
+                    <input type="text" name="scope" required placeholder="e.g., 1-yr Web/Social, NA, or Major Sample">
+                </label>
+                <label>
+                    <span>Tracks, Deadline &amp; Budget Range</span>
+                    <textarea name="brief" rows="4" required placeholder="Cue titles/ISRCs, rough cut link, air dates, budget anchor"></textarea>
+                </label>
+                <div class="form-footer">
+                    <button type="submit">Send Inquiry</button>
+                    <span id="inquiry-status" role="status" aria-live="polite"></span>
+                </div>
+            </form>
+            <p class="sync-fallback">
+                Prefer direct mail? <a href="mailto:sync@sonori.com">sync@sonori.com</a> ·
+                <a href="../terms/">Licensing &amp; Terms</a>
+            </p>
+        </section>
+    </div>
   </main>
 
   <script type="module" src="script.js" defer></script>

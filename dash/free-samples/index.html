@@ -3,45 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sonori Music Gallery</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <title>Sonori — Free Sampler</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <header class="header-container">
         <h1 class="header">S O N O R I</h1>
-        <h2 class="subheader">Music Gallery</h2>
+        <h2 class="subheader">Free Sampler</h2>
 
-        <nav class="dash-container">
-    <a href="../../">gallery</a>
-    <a href="../sync/">sync / label</a>
-    <a href="../free-samples/">free sample</a>
-    <a href="../about/">about</a>
-    <a href="../terms/">terms</a>
-  </nav>
-
+        <nav class="dash-container" aria-label="Site navigation">
+            <a href="../../">gallery</a>
+            <a href="../sync/">sync / label</a>
+            <a href="./" aria-current="page">free sample</a>
+            <a href="../about/">about</a>
+            <a href="../terms/">terms</a>
+        </nav>
     </header>
 
-    <div class="body-container">
-            <form>
-  <label for="user-email">Email Address</label>
-  <input 
-    type="email" 
-    id="user-email" 
-    name="email" 
-    placeholder="you@example.com" 
-    autocomplete="email" 
-    required 
-  />
-  <button class="submit" type="submit">Submit</button>
-</form>
-    </div>
+    <div class="body-container free-container">
+        <section class="free-hero">
+            <p class="free-kicker">3–5 Tracks · 24-bit WAV · Royalty-Free Indie License · No Content ID</p>
+            <p class="free-lead">
+                Test Sonori in your own sessions before buying a full pack. Enter your email to get an
+                instant download link for the sampler ZIP—complete with BPM/key filenames, metadata,
+                and the Indie License PDF.
+            </p>
+        </section>
 
-   
+        <section class="free-section" aria-labelledby="included-heading">
+            <h3 id="included-heading" class="section-heading">What&apos;s Inside the ZIP</h3>
+            <div class="spec-grid">
+                <div class="spec-card">
+                    <h4>Lossless Audio</h4>
+                    <p>24-bit WAV masters ready to chop, loop, or arrange straight in your DAW.</p>
+                </div>
+                <div class="spec-card">
+                    <h4>Clean Metadata</h4>
+                    <p>BPM, key, and track ID in every filename plus the README cue sheet.</p>
+                </div>
+                <div class="spec-card">
+                    <h4>Indie Cleared</h4>
+                    <p>100% royalty-free for indie releases. <a href="../terms/">Terms apply</a> for labels &amp; sync.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="free-section" aria-labelledby="preview-heading">
+            <h3 id="preview-heading" class="section-heading">Preview the Tracks</h3>
+            <ul id="sampler-track-list" class="sampler-list">
+                <!-- Hydrated from catalog.json in script.js -->
+                <li class="sampler-item">
+                    <div class="sampler-meta">
+                        <span class="sampler-title">Track 01 — Sampler Preview</span>
+                        <span class="sampler-tags">92 BPM · Am · WAV</span>
+                    </div>
+                    <button type="button" class="preview-btn" data-preview="">Play</button>
+                </li>
+                <li class="sampler-item">
+                    <div class="sampler-meta">
+                        <span class="sampler-title">Track 02 — Sampler Preview</span>
+                        <span class="sampler-tags">108 BPM · Fm · WAV</span>
+                    </div>
+                    <button type="button" class="preview-btn" data-preview="">Play</button>
+                </li>
+                <li class="sampler-item">
+                    <div class="sampler-meta">
+                        <span class="sampler-title">Track 03 — Sampler Preview</span>
+                        <span class="sampler-tags">124 BPM · Dm · WAV</span>
+                    </div>
+                    <button type="button" class="preview-btn" data-preview="">Play</button>
+                </li>
+            </ul>
+        </section>
+
+        <section class="free-section free-form-section" aria-labelledby="claim-heading">
+            <h3 id="claim-heading" class="section-heading">Get the Download Link</h3>
+            <form id="free-sampler-form" class="free-form" novalidate>
+                <label for="user-email">Email Address</label>
+                <div class="form-row">
+                    <input
+                        type="email"
+                        id="user-email"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required
+                    />
+                    <button class="submit" type="submit">Send Sampler</button>
+                </div>
+                <p id="free-status" class="form-status" role="status" aria-live="polite"></p>
+                <p class="form-note">
+                    Sent straight to your inbox—no account required. Occasional new pack drops only, unsubscribe anytime.
+                    By downloading, you agree to the <a href="../terms/">Indie License Terms</a>.
+                </p>
+            </form>
+        </section>
+    </div>
   </main>
+
+  <script type="module" src="script.js" defer></script>
+</body>
+</html>
 
   <script type="module" src="script.js" defer></script>
 </body>

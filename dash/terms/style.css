@@ -73,6 +73,16 @@ h2 {
     font-weight: normal;
 }
 
+h3 {
+    font-family: "Made Mountain", serif;
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin: 24px 0 12px;
+    padding-top:12px;
+    color: #ffffff;
+}
+
 a:hover {
     cursor: pointer;
 }
@@ -98,6 +108,12 @@ a:hover {
     color: inherit;
     white-space: nowrap;
     transition: opacity 0.2s ease;
+}
+.dash-container a:hover,
+.dash-container a[aria-current="page"] {
+    opacity: 1;
+    text-decoration: underline;
+    text-underline-offset: 6px;
 }
 
 .dash-container a:hover {
