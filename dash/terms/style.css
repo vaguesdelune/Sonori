@@ -124,6 +124,9 @@ h3 {
     margin-top: 28px;
     background-color: #0b0b0b;
     background-image: url("../../assets/noise.svg");
+    background-repeat: repeat;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
 }
 
 /* Terms-Specific Layout */
