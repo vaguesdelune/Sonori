@@ -144,6 +144,34 @@ p {
 
 
 @media (max-width: 600px) {
+.header-container {
+        top: 12px;
+        padding: 18px 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+        letter-spacing: 8px;
+        text-indent: 8px;
+    }
+
+    h2 {
+        font-size: 13px;
+        letter-spacing: 3px;
+        text-indent: 3px;
+    }
+
+    .dash-container {
+        margin-top: 18px;
+        font-size: 10px;
+        letter-spacing: 2px;
+        gap: 6px 0;
+    }
+
+    .dash-container a {
+        padding: 2px 9px;
+    }
+
     p{
         padding:4%;
         font-size: 13px;

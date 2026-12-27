@@ -71,15 +71,6 @@ h2 {
     font-weight: normal;
 }
 
-h3 {
-    font-family: "Made Mountain", serif;
-    font-size: 18px;
-    font-weight: normal;
-    letter-spacing: 3px;
-    margin: 0 0 10px;
-    color: #ffffff;
-}
-
 a:hover {
     cursor: pointer;
 }
@@ -116,6 +107,15 @@ a:hover {
 
 .dash-container a:last-child {
     border-right: none;
+}
+
+h3 {
+    font-family: "Made Mountain", serif;
+    font-size: 18px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin: 0 0 10px;
+    color: #ffffff;
 }
 
 .body-container {
@@ -394,6 +394,34 @@ a:hover {
 @media (max-width: 600px) {
     main {
         padding: 12px;
+    }
+
+    .header-container {
+        top: 12px;
+        padding: 18px 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+        letter-spacing: 8px;
+        text-indent: 8px;
+    }
+
+    h2 {
+        font-size: 13px;
+        letter-spacing: 3px;
+        text-indent: 3px;
+    }
+
+    .dash-container {
+        margin-top: 18px;
+        font-size: 10px;
+        letter-spacing: 2px;
+        gap: 6px 0;
+    }
+
+    .dash-container a {
+        padding: 2px 9px;
     }
 
     .body-container {
